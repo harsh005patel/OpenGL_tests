@@ -147,7 +147,7 @@ int main() {
 	GLuint uniID = glGetUniformLocation(shaderProgram.ID, "scale");
 
 
-	const char* imageName = "road.png";
+	const char* imageName = "girl2.png";
 	std::filesystem::path imagePath = std::filesystem::path("Input") / imageName;
 	if (!std::filesystem::exists(imagePath))
 		imagePath = imageName;
