@@ -23,7 +23,6 @@
     <ClCompile Include="EBO.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="shaderClass.cpp" />
-    <ClCompile Include="Mesh.cpp" />
     <ClCompile Include="Spline.cpp" />
     <ClCompile Include="stb.cpp" />
     <ClCompile Include="Texture.cpp" />
@@ -37,14 +36,13 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="EBO.h" />
-    <ClInclude Include="Mesh.h" />
     <ClInclude Include="Spline.h" />
     <ClInclude Include="Texture.h" />
     <ClInclude Include="shaderClass.h" />
     <ClInclude Include="VBO.h" />
   </ItemGroup>
   <ItemGroup>
-   <Image Include="Input\girl.png" />
+    <Image Include="Input\girl.png" />
     <Image Include="Input\girl2.png" />
     <Image Include="road.png" />
   </ItemGroup>
