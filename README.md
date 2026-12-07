@@ -1,13 +1,11 @@
-# OpenGL Spline Ribbon Graphics Assignment
+# Geometry along the Catmull-ROM Spline
 
 A C++ graphics assignment that generates and renders a textured ribbon
 along a spline using OpenGL.
 
 ## Project overview
 
-The application loads control points from `Input/points.txt`,
-interpolates a smooth Catmull--Rom spline, generates ribbon geometry
-along the curve, and renders the mesh with a texture.
+The application takes 2D control points from `Input/points.txt`, width and texture image as input. It interpolates a smooth Catmull–Rom spline, generates ribbon geometry of the specified width along the curve, maps a texture onto the ribbon, and renders the final textured spline ribbon in an OpenGL window.
 
 ## How the spline geometry is created
 
@@ -123,6 +121,3 @@ I followed tutorials by **Victor Gordan** to learn the OpenGL setup and
 rendering workflow and used them as a learning resource while developing
 this project.
 
-## Assignment
-
-Graphics Assignment --- OpenGL Spline Ribbon
